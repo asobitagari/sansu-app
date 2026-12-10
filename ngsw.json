@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1794965914362,
+  "timestamp": 1796916042784,
   "index": "/sansu-app/index.html",
   "assetGroups": [
     {
@@ -12,7 +12,7 @@
       },
       "urls": [
         "/sansu-app/index.html",
-        "/sansu-app/main-JLW6X7OU.js",
+        "/sansu-app/main-MCF2AQ5L.js",
         "/sansu-app/manifest.webmanifest",
         "/sansu-app/styles-JKXS3N34.css"
       ],
@@ -46,8 +46,8 @@
     "/sansu-app/icons/icon.svg": "7be8c5aa2b6fd9995c10136071ca432e51629f59",
     "/sansu-app/icons/maskable-512.png": "17fc96e7b4ce6d23d9b3ea7166de98fdbe4263b1",
     "/sansu-app/icons/maskable.svg": "99da76905702616aa42c0e7884a04ac2b32eb418",
-    "/sansu-app/index.html": "c20275789b7c7975980e15191a65528e93e5e66a",
-    "/sansu-app/main-JLW6X7OU.js": "e7c3982f13357a30cf6bf63f94302af60e83b9a3",
+    "/sansu-app/index.html": "1fd3096dc8f8852334fe7380e69e7338acbab2bc",
+    "/sansu-app/main-MCF2AQ5L.js": "43850f439463386ccfd30ce01365798d3899bbf7",
     "/sansu-app/manifest.webmanifest": "184a0a0b07d2a337fd15689c2cccc2a53d1b4b73",
     "/sansu-app/styles-JKXS3N34.css": "86011919ffe9cd2497eba5e0a12d7c478f3c4775"
   },
